@@ -1,10 +1,9 @@
-﻿# Mobile Karyana POS v1.2.3 (Build 10)
+﻿# Mobile Karyana POS v1.2.4 (Build 11)
 
-- **Package ID:** `com.hsservices.karyana_pos`
-- **Artifact:** `MobileKaryanaPOS_v1.2.3.apk`
-- **Size:** 81.3 MB (85252680 bytes)
-- **SHA-256:** `B3FFEEF8CA71A1D5736DA1F4C410E5A2DDD837DC24AB5812F5D7542449CB7D97`
+## Downloads
+- **Android (APK):** `MobileKaryanaPOS_v1.2.4.apk` (81.4 MB)
+- **Windows PC:** `MobileKaryanaPOS_Setup_v1.2.4.exe` (14.74 MB)
 
-## Installation & Upgrade
-- **Fresh Install:** `adb install "MobileKaryanaPOS_v1.2.3.apk"`
-- **Upgrade (Preserves SQLite Data):** `adb install -r "MobileKaryanaPOS_v1.2.3.apk"`
+## SHA-256 Checksums
+- Android: `61ABF1886D92119DD4B0FB626AFC392C6BCBB78E097F5B0CC79AD4EDCFEFBE86`
+- Windows: `0AB5E3ED6B7B5519C4E1D8221D47E266DCFC3A046138C20714D2B217BD9286DD`
