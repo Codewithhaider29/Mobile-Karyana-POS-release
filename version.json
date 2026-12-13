@@ -1,20 +1,20 @@
 ﻿{
     "product":  "Mobile Karyana POS",
     "productCode":  "KARYANA_POS",
-    "version":  "1.3.7",
-    "buildNumber":  21,
-    "tag":  "v1.3.7",
+    "version":  "1.3.8",
+    "buildNumber":  22,
+    "tag":  "v1.3.8",
     "platforms":  {
                       "android":  {
-                                      "fileName":  "MobileKaryanaPOS_v1.3.7.apk",
-                                      "sizeBytes":  85928588,
-                                      "sha256":  "A1869A42C03595376A034D904E0DE1FD1C234A98D639469DA83CBB46C8EA0870"
+                                      "fileName":  "MobileKaryanaPOS_v1.3.8.apk",
+                                      "sizeBytes":  85945292,
+                                      "sha256":  "8ABFA00346B8F1EC4CD555365EB3FD447B5A76C0DEDD61AEE30D53AC2F70AA60"
                                   },
                       "windows":  {
-                                      "fileName":  "MobileKaryanaPOS_Setup_v1.3.7.exe",
-                                      "sizeBytes":  15917772,
-                                      "sha256":  "D5D43B549D9481636FAB9121B1DA9DF58BE4557775A0E540D4AC4CCEA8B4B67A"
+                                      "fileName":  "MobileKaryanaPOS_Setup_v1.3.8.exe",
+                                      "sizeBytes":  15925263,
+                                      "sha256":  "5949DB66C2489E321F976CDC1DE477EF32FE1199DA6CAD66D59D35F50AB486E8"
                                   }
                   },
-    "publishedAt":  "2026-12-13T10:24:32Z"
+    "publishedAt":  "2026-12-13T10:49:49Z"
 }
